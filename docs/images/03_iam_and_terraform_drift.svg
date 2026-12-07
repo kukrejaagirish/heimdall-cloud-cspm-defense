@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="338" viewBox="0 0 960 338">
+  <rect width="960" height="338" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="960" height="38" rx="12" fill="#161b22"/>
+  <rect y="26" width="960" height="12" fill="#161b22"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+  <text x="480" y="24" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">HEIMDALL — Wildcard IAM &amp; Out-of-Band Terraform IaC Drift Sentinel</text>
+  <text x="24" y="58" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700">$ heimdall --module drift --tf-state scenarios/main.tf</text>
+  <text x="24" y="82" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> [CloudIAMAuditor + TerraformDriftSentinel] Checking IAM &amp; Live IaC Drift...</text>
+  <text x="24" y="104" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> [CRITICAL] Wildcard `*:*` Administrator Policy Attached to `ci-deploy-bot-prod` (CIS-IAM-1.16)</text>
+  <text x="24" y="126" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">   Principal holds unrestricted `*:*` permissions across cloud control plane.</text>
+  <text x="24" y="148" fill="#e3b341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> [MEDIUM] Stale Static Access Key (214d) on `ci-deploy-bot-prod` (CIS-IAM-1.14)</text>
+  <text x="24" y="170" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">   Long-lived static credential exceeds 90-day rotation SLA.</text>
+  <text x="24" y="192" fill="#ffa657" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> [HIGH] Console Principal `breakglass-cloud-admin` Missing Hardware MFA (CIS-IAM-1.10)</text>
+  <text x="24" y="214" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">   Interactive cloud console login permitted without MFA enforcement.</text>
+  <text x="24" y="236" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> [CRITICAL] Out-of-Band IaC Drift Detected on `aws_security_group.payments_rds` (IAC-DRIFT-01)</text>
+  <text x="24" y="258" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">   Terraform state `ingress=10.20.0.0/16:5432` mutated in live cloud to `ingress=0.0.0.0/0:5432`.</text>
+  <text x="24" y="280" fill="#ffa657" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> [HIGH] Out-of-Band IaC Drift Detected on `azurerm_storage_account.ledger_backup` (IAC-DRIFT-01)</text>
+  <text x="24" y="302" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">   Terraform state `min_tls_version=TLS1_2` mutated in live cloud to `min_tls_version=TLS1_0`.</text>
+</svg>

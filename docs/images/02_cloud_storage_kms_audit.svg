@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250">
+  <rect width="960" height="250" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="960" height="38" rx="12" fill="#161b22"/>
+  <rect y="26" width="960" height="12" fill="#161b22"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+  <text x="480" y="24" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">HEIMDALL — Multi-Cloud Storage &amp; KMS CMK Encryption Audit</text>
+  <text x="24" y="58" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700">$ heimdall --module storage --target scenarios/multi_cloud_infra.json</text>
+  <text x="24" y="82" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> [CloudStorageAuditor] Scanning AWS S3, Azure Blob &amp; GCP Cloud Storage...</text>
+  <text x="24" y="104" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> [CRITICAL] Publicly Exposed Storage Bucket `stark-kyc-lake-prod` (AWS) (CIS-CLOUD-2.1.5)</text>
+  <text x="24" y="126" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">   Resource: AWS://stark-kyc-lake-prod | Fix: Enable Account-level Block Public Access and restrict bucket policy to VPC Endpoint / IAM principals.</text>
+  <text x="24" y="148" fill="#ffa657" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> [HIGH] Missing Customer-Managed KMS Key (CMK) on `stark-kyc-lake-prod` (RBI-CLOUD-ENC-01)</text>
+  <text x="24" y="170" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">   Resource: AWS://stark-kyc-lake-prod | Fix: Enforce KMS CMK encryption with automatic 90-day key rotation.</text>
+  <text x="24" y="192" fill="#e3b341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"> [MEDIUM] Server Access Logging Disabled on `stark-kyc-lake-prod` (CIS-CLOUD-3.6)</text>
+  <text x="24" y="214" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">   Resource: AWS://stark-kyc-lake-prod | Fix: Enable S3/Blob access logging and CloudTrail data events.</text>
+</svg>
