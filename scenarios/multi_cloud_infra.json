@@ -1,0 +1,49 @@
+{
+  "organization": "Stark Global Multi-Cloud (AWS + Azure + GCP)",
+  "storage_buckets": [
+    {
+      "name": "stark-kyc-lake-prod",
+      "provider": "AWS",
+      "public_access": true,
+      "kms_cmk_encrypted": false,
+      "access_logging": false
+    },
+    {
+      "name": "stark-audit-archive",
+      "provider": "GCP",
+      "public_access": false,
+      "kms_cmk_encrypted": true,
+      "access_logging": true
+    }
+  ],
+  "iam_identities": [
+    {
+      "name": "ci-deploy-bot-prod",
+      "wildcard_admin": true,
+      "console_access": false,
+      "mfa_enabled": false,
+      "access_key_age_days": 214
+    },
+    {
+      "name": "breakglass-cloud-admin",
+      "wildcard_admin": false,
+      "console_access": true,
+      "mfa_enabled": false,
+      "access_key_age_days": 15
+    }
+  ],
+  "iac_drift_records": [
+    {
+      "resource_id": "aws_security_group.payments_rds",
+      "tf_state": "ingress=10.20.0.0/16:5432",
+      "live_state": "ingress=0.0.0.0/0:5432",
+      "security_critical": true
+    },
+    {
+      "resource_id": "azurerm_storage_account.ledger_backup",
+      "tf_state": "min_tls_version=TLS1_2",
+      "live_state": "min_tls_version=TLS1_0",
+      "security_critical": false
+    }
+  ]
+}
